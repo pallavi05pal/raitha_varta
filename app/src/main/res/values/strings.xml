@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Raitha Varta</string>
+    <!-- Feature labels -->
+    <string name="fab_ask_expert">Ask Expert</string>
+    <string name="filter_all">All</string>
+    <string name="filter_paddy">Paddy</string>
+    <string name="filter_areca">Areca</string>
+    <string name="filter_coconut">Coconut</string>
+    <string name="filter_tomato">Tomato</string>
+    <string name="translate_toggle_en">English</string>
+    <string name="translate_toggle_kn">ಕನ್ನಡ</string>
+    <string name="download_model">Downloading language…</string>
+    <string name="today_tip">Daily Tip</string>
+    <string name="success_story">Success Story</string>
+    <string name="expert_response_title">Expert Advice</string>
+    <string name="expert_photo_prompt">Take a photo of the infected leaf</string>
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="close">Close</string>
+    <string name="content_desc_tip_image">Crop Image</string>
+    <string name="content_desc_farmer_photo">Farmer Photo</string>
+</resources>

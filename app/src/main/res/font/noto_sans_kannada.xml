@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Placeholder for Noto Sans Kannada font family.
+
+  To use a static embedded font instead of FontFamily.Default:
+  1. Download from https://fonts.google.com/noto/specimen/Noto+Sans+Kannada
+     and save these files into app/src/main/res/font/:
+       - noto_sans_kannada_regular.ttf
+       - noto_sans_kannada_medium.ttf
+       - noto_sans_kannada_bold.ttf
+  2. In Type.kt, replace `FontFamily.Default` with:
+       FontFamily(
+         Font(R.font.noto_sans_kannada_regular, FontWeight.Normal),
+         Font(R.font.noto_sans_kannada_medium,  FontWeight.Medium),
+         Font(R.font.noto_sans_kannada_bold,    FontWeight.Bold)
+       )
+
+  Note: Android ships Noto fonts for all Indic scripts (incl. Kannada)
+  by default from API 21+, so FontFamily.Default already uses Noto Sans
+  Kannada for Kannada Unicode code points on device.
+-->

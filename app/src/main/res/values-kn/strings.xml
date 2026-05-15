@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ರೈತ ವಾರ್ತೆ</string>
+    <!-- Feature labels -->
+    <string name="fab_ask_expert">ತಜ್ಞರನ್ನು ಕೇಳಿ</string>
+    <string name="filter_all">ಎಲ್ಲವೂ</string>
+    <string name="filter_paddy">ಭತ್ತ</string>
+    <string name="filter_areca">ಅಡಿಕೆ</string>
+    <string name="filter_coconut">ತೆಂಗು</string>
+    <string name="filter_tomato">ಟೊಮೆಟೊ</string>
+    <string name="translate_toggle_en">English</string>
+    <string name="translate_toggle_kn">ಕನ್ನಡ</string>
+    <string name="download_model">ಭಾಷೆ ಡೌನ್‌ಲೋಡ್ ಆಗುತ್ತಿದೆ…</string>
+    <string name="today_tip">ಇಂದಿನ ಸಲಹೆ</string>
+    <string name="success_story">ಯಶಸ್ಸಿನ ಕಥೆ</string>
+    <string name="expert_response_title">ತಜ್ಞ ಸಲಹೆ</string>
+    <string name="expert_photo_prompt">ರೋಗ ಪೀಡಿತ ಎಲೆಯ ಫೋಟೋ ತೆಗೆಯಿರಿ</string>
+    <string name="camera">ಕ್ಯಾಮರಾ</string>
+    <string name="gallery">ಗ್ಯಾಲರಿ</string>
+    <string name="close">ಮುಚ್ಚಿ</string>
+    <string name="content_desc_tip_image">ಬೆಳೆ ಚಿತ್ರ</string>
+    <string name="content_desc_farmer_photo">ರೈತರ ಫೋಟೋ</string>
+</resources>

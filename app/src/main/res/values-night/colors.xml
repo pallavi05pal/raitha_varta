@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Background -->
+    <color name="colorBackground">#0A1A0D</color>
+    <!-- Surface -->
+    <color name="colorSurface">#152A18</color>
+    <!-- Primary -->
+    <color name="colorPrimary">#81C784</color>
+    <!-- On Primary -->
+    <color name="colorOnPrimary">#003300</color>
+    <!-- Secondary -->
+    <color name="colorSecondary">#A5D6A7</color>
+    <!-- On Surface -->
+    <color name="colorOnSurface">#E8F5E9</color>
+    <!-- On Background -->
+    <color name="colorOnBackground">#D5E8D4</color>
+    <!-- Outline -->
+    <color name="colorOutline">#2E7D32</color>
+    <!-- Surface Variant -->
+    <color name="colorSurfaceVariant">#1C3B20</color>
+    <!-- Error -->
+    <color name="colorError">#EF5350</color>
+    <!-- Scrim -->
+    <color name="colorScrim">#80000000</color>
+    <!-- Splash Background (deep forest green) -->
+    <color name="colorSplashBackground">#0D3B0D</color>
+</resources>
